@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="APIDesign/APIDesign.csproj" />
+  <Project Path="DesignPatternsDemo/DesignPatternsDemo.csproj" />
+  <Project Path="APIDesign.Tests/APIDesign.Tests.csproj" />
+  <Project Path="DesignPatternsDemo.Tests/DesignPatternsDemo.Tests.csproj" />
+</Solution>
